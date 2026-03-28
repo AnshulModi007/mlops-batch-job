@@ -1,0 +1,16 @@
+2026-03-28T14:25:48 | INFO     | ============================================================
+2026-03-28T14:25:48 | INFO     | JOB STARTED
+2026-03-28T14:25:48 | INFO     | ============================================================
+2026-03-28T14:25:48 | INFO     | Arguments: input=nonexistent.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-03-28T14:25:48 | INFO     | Config loaded and validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28T14:25:48 | INFO     | Random seed set to 42
+2026-03-28T14:25:48 | ERROR    | Job failed with error: Input file not found: nonexistent.csv
+Traceback (most recent call last):
+  File "C:\Users\ANSHUL MODI\OneDrive\Desktop\primetradeai_project\run.py", line 270, in main
+    df = load_data(args.input, logger)
+  File "C:\Users\ANSHUL MODI\OneDrive\Desktop\primetradeai_project\run.py", line 140, in load_data
+    raise FileNotFoundError(f"Input file not found: {input_path}")
+FileNotFoundError: Input file not found: nonexistent.csv
+2026-03-28T14:25:48 | INFO     | ============================================================
+2026-03-28T14:25:48 | INFO     | JOB COMPLETED WITH ERROR
+2026-03-28T14:25:48 | INFO     | ============================================================
